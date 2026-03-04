@@ -45,7 +45,6 @@ Curated collection of workflow-oriented skills for AI coding agents.
 |-------|-------------|
 | **mcp-builder** | Build MCP servers (Model Context Protocol) in Python or Node/TypeScript with 4-phase workflow |
 | **skill-creator** | Meta-skill for creating new Claude skills with best practices, schemas, and patterns |
-| **sentry** | Read-only Sentry observability: inspect issues, summarize production errors, query health data |
 
 ### Agentic Engineering
 
