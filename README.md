@@ -1,6 +1,6 @@
-# Claude Skills Collection
+# Agent Skills
 
-Curated collection of workflow-oriented skills for Claude Code and Codex.
+Curated collection of workflow-oriented skills for AI coding agents.
 
 ## Skills
 
