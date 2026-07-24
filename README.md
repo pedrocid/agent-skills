@@ -51,3 +51,4 @@ Curated collection of workflow-oriented skills for AI coding agents.
 | Skill | Description |
 |-------|-------------|
 | **harness-engineering** | Design and improve harnesses for AI coding agents: constraints, feedback loops, observability, linters, and agent-first architecture |
+| **software-project-quality-foundation** | Establish a language- and platform-agnostic quality foundation with test-first workflows, coverage, mutation testing, static analysis, QA, hooks, and CI before production code |
